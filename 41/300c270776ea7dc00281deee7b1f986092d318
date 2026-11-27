@@ -1,0 +1,54 @@
+Source/Terminals.Plugins.Rdp/TerminalsRdpExport.cs
+  s_d28f92cb33319f::t_28d5299bdec0b1 68-69
+Source/Terminals.Plugins.Rdp/RdpLocalResourcesControl.cs
+  s_d28f92cb33319f::t_24735f363ffaec 56
+  s_d28f92cb33319f::t_03378ff71cc81e 76
+Source/Terminals.Plugins.Rdp/RDPConnection.cs
+  s_d28f92cb33319f::t_0512596b1ef5f9 485-508
+  s_d28f92cb33319f::t_3b421e5f1b9d7d 7
+Source/Terminals.Plugins.Rdp/RdpLocalResourcesControl.Designer.cs
+  s_d28f92cb33319f::t_b569c40369d81a 145-154
+  s_d28f92cb33319f::t_9e236efd3b85ee 41
+  s_d28f92cb33319f::t_6590b1e755f425 178
+  s_d28f92cb33319f::t_2899775b42f485 199
+Source/Tests/Integrations/ExportRdpTest.cs
+  s_d28f92cb33319f::t_7b0d4211f006ee 32
+Source/Terminals.Common/Configuration/FavoriteConfigurationElement.cs
+  s_d28f92cb33319f::t_398c3faa0090da 1205
+  s_d28f92cb33319f::t_b46bf2b693f2d4 1206-1220
+  s_d28f92cb33319f::t_a0539a41f35b4e 130
+Source/Terminals/Integration/Import/ImportRDP.cs
+  s_d28f92cb33319f::t_5437eb44cdc439 20
+  s_d28f92cb33319f::t_7c567356316222 150-152
+Source/Tests/Integrations/ImportRdpTest.cs
+  s_d28f92cb33319f::t_55eb33f0892aff 58-67
+Source/Tests/UserInterface/ProtocolOptionsPanelTests.cs
+  s_d28f92cb33319f::t_6380b967c1f591 76
+  s_d28f92cb33319f::t_1043c23d524d45 77-84
+Source/Terminals/ExportImport/ExportImport.cs
+  s_d28f92cb33319f::t_da6508f1ef7add 121
+  s_d28f92cb33319f::t_5c2f380e5201d7 402-404
+Source/Terminals/Integration/Export/ExportRdp.cs
+  s_d28f92cb33319f::t_e040427ecb87d7 91
+Source/Terminals.Plugins.Rdp/RdpRedirectOptions.cs
+  s_d28f92cb33319f::t_e271b721109e17 14-19,86
+Source/Terminals.Plugins.Rdp/RdpOptionsConverter.cs
+  s_d28f92cb33319f::t_700e7efa197c37 57
+  s_d28f92cb33319f::t_f09ac82515c370 152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "41300c270776ea7dc00281deee7b1f986092d318",
+  "prompts": {},
+  "sessions": {
+    "s_d28f92cb33319f": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "fd1c741e-cd01-44ae-8a31-05e0418acbbb",
+        "model": "unknown"
+      },
+      "human_author": "xz42186 <xz42186@ly.com>"
+    }
+  }
+}
