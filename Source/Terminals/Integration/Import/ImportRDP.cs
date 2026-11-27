@@ -17,6 +17,7 @@ namespace Terminals.Integration.Import
         #region Property names
 
         internal const string AUDIOMODE = "audiomode:i:";
+        internal const string AUDIOCAPTUREMODE = "audiocapturemode:i:";
         internal const string BITMAPPERISTENCE = "bitmapcachepersistenable:i:";
         internal const string CONNECTTOCONSOLE = "connect to console:i:";
         internal const string COLORS = "session bpp:i:";
@@ -145,6 +146,9 @@ namespace Terminals.Integration.Import
                     break;
                 case AUDIOMODE:
                     favorite.Sounds = ConvertToSounds(propertyValue);
+                    break;
+                case AUDIOCAPTUREMODE:
+                    favorite.RedirectAudioCapture = ParseBoolean(propertyValue);
                     break;
                 case ENABLECOMPRESSION:
                     favorite.EnableCompression = ParseBoolean(propertyValue);

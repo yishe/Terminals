@@ -55,6 +55,16 @@ namespace Tests.Integrations
             Assert.AreEqual(3333, importedPort, "Sever name field can also contain port");
         }
 
+        [TestMethod]
+        public void AudioCaptureModeEnabled_Imports_RedirectAudioCapture()
+        {
+            string modifiedContent = ExportRdpTest.EXPECTED_CONTENT
+                .Replace("audiocapturemode:i:0", "audiocapturemode:i:1");
+            var fromModified = ImportFileContent(this.TestContext, modifiedContent);
+            bool imported = fromModified[0].RedirectAudioCapture;
+            Assert.IsTrue(imported, "audiocapturemode:i:1 has to enable the microphone redirection");
+        }
+
         private static string CreatePortInServerName()
         {
             string modifiedContent = ExportRdpTest.EXPECTED_CONTENT

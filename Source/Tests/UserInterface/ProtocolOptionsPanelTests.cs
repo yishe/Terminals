@@ -74,6 +74,15 @@ namespace Tests.UserInterface
         }
 
         [TestMethod]
+        public void Rdp_LoadSave_KeepsRedirectAudioCapture()
+        {
+            this.AssertExpectedPropertyValue<RdpOptions, bool>(KnownConnectionConstants.RDP,
+                  (options, newValue) => options.Redirect.AudioCapture = newValue,
+                  options => options.Redirect.AudioCapture,
+                  true);
+        }
+
+        [TestMethod]
         public void Rdp_LoadSave_KeepsWorkingFolder()
         {
             this.AssertExpectedPropertyValue<RdpOptions, string>(KnownConnectionConstants.RDP,

@@ -54,6 +54,7 @@ namespace Terminals.Plugins.Rdp
 
         private void ToRedirect(FavoriteConfigurationElement favorite, RdpRedirectOptions redirect)
         {
+            redirect.AudioCapture = favorite.RedirectAudioCapture;
             redirect.Clipboard = favorite.RedirectClipboard;
             redirect.Devices = favorite.RedirectDevices;
             redirect.drives = favorite.redirectedDrives;
@@ -148,6 +149,7 @@ namespace Terminals.Plugins.Rdp
 
         private void FromRedirect(FavoriteConfigurationElement favorite, RdpRedirectOptions redirect)
         {
+            favorite.RedirectAudioCapture = redirect.AudioCapture;
             favorite.RedirectClipboard = redirect.Clipboard;
             favorite.RedirectDevices = redirect.Devices;
             favorite.redirectedDrives = redirect.drives;

@@ -127,6 +127,7 @@ namespace Terminals
                                                        SshVersion = this.SshVersion,
                                                        Port = this.Port,
                                                        Protocol = this.Protocol,
+                                                       RedirectAudioCapture = this.RedirectAudioCapture,
                                                        RedirectClipboard = this.RedirectClipboard,
                                                        RedirectDevices = this.RedirectDevices,
                                                        RedirectedDrives = this.RedirectedDrives,
@@ -1198,6 +1199,22 @@ namespace Terminals
             set
             {
                 this["redirectDevices"] = value;
+            }
+        }
+
+        /// <summary>
+        /// Gets or sets, if the local microphone is redirected to the remote session (audio capture).
+        /// </summary>
+        [ConfigurationProperty("redirectAudioCapture", DefaultValue = false)]
+        public Boolean RedirectAudioCapture
+        {
+            get
+            {
+                return (Boolean)this["redirectAudioCapture"];
+            }
+            set
+            {
+                this["redirectAudioCapture"] = value;
             }
         }
 

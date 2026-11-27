@@ -29,6 +29,7 @@ redirectprinters:i:0
 gatewayhostname:s:
 gatewayusagemethod:i:0
 audiomode:i:2
+audiocapturemode:i:0
 compression:i:0
 allow font smoothing:i:0
 redirectclipboard:i:1

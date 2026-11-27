@@ -4,6 +4,7 @@ using System.Drawing;
 using System.Windows.Forms;
 using AxMSTSCLib;
 using System.IO;
+using System.Reflection;
 using Terminals.Configuration;
 using Terminals.Data;
 using Terminals.Forms.Controls;
@@ -481,6 +482,30 @@ namespace Terminals.Connections
             this.client.AdvancedSettings3.PerformanceFlags = rdpOptions.UserInterface.PerformanceFlags;
             this.client.AdvancedSettings6.RedirectClipboard = rdpOptions.Redirect.Clipboard;
             this.client.AdvancedSettings6.RedirectDevices = rdpOptions.Redirect.Devices;
+            this.ConfigureAudioCapture(rdpOptions.Redirect.AudioCapture);
+        }
+
+        /// <summary>
+        /// The bundled RDP 6.1 interop doesnt expose the audio capture (microphone) redirection,
+        /// which was added to IMsRdpClientAdvancedSettings7. Because the installed client exposes
+        /// all its settings also through IDispatch, the value can be set late bound. Clients,
+        /// which dont know the property (older than Windows 7), simply ignore the request.
+        /// </summary>
+        private void ConfigureAudioCapture(bool redirectAudioCapture)
+        {
+            if (!redirectAudioCapture)
+                return;
+
+            try
+            {
+                object advancedSettings = this.client.AdvancedSettings7;
+                advancedSettings.GetType().InvokeMember("AudioCaptureRedirectionMode", BindingFlags.SetProperty,
+                    null, advancedSettings, new object[] { redirectAudioCapture });
+            }
+            catch (Exception exception)
+            {
+                Logging.Info("Unable to redirect the local microphone to the RDP session.", exception);
+            }
         }
 
         private void ConfigureConnectionBar(RdpOptions rdpOptions)

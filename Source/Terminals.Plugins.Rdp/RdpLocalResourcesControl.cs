@@ -53,6 +53,7 @@ namespace Terminals.Forms.EditFavorite
             rdpOptions.Redirect.Clipboard = this.chkRedirectClipboard.Checked;
             rdpOptions.Redirect.Devices = this.RedirectDevices;
             rdpOptions.Redirect.SmartCards = this.chkRedirectSmartcards.Checked;
+            rdpOptions.Redirect.AudioCapture = this.chkRedirectAudioCapture.Checked;
 
             // because of changing protocol the value of the combox doesnt have to be selected
             if (this.cmbSounds.SelectedIndex >= 0)
@@ -72,6 +73,7 @@ namespace Terminals.Forms.EditFavorite
             this.chkRedirectClipboard.Checked = rdpOptions.Redirect.Clipboard;
             this.RedirectDevices = rdpOptions.Redirect.Devices;
             this.chkRedirectSmartcards.Checked = rdpOptions.Redirect.SmartCards;
+            this.chkRedirectAudioCapture.Checked = rdpOptions.Redirect.AudioCapture;
             this.cmbSounds.SelectedIndex = (Int32)rdpOptions.Redirect.Sounds;
         }
 

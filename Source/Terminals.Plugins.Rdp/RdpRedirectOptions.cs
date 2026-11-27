@@ -11,7 +11,12 @@ namespace Terminals.Data
         public Boolean Printers { get; set; }
         public Boolean SmartCards { get; set; }
         public Boolean Devices { get; set; }
-        
+
+        /// <summary>
+        /// Gets or sets, if the local microphone is redirected to the remote session (audio capture).
+        /// </summary>
+        public Boolean AudioCapture { get; set; }
+
         private RemoteSounds sounds = RemoteSounds.DontPlay;
         public RemoteSounds Sounds
         {
@@ -78,6 +83,7 @@ namespace Terminals.Data
                     Printers = this.Printers,
                     SmartCards = this.SmartCards,
                     Devices = this.Devices,
+                    AudioCapture = this.AudioCapture,
                     Sounds = this.Sounds,
                     Clipboard = this.Clipboard,
                     drives = this.drives

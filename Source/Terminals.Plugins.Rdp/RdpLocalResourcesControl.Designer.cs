@@ -38,6 +38,7 @@
             this.chkPrinters = new System.Windows.Forms.CheckBox();
             this.txtDesktopShare = new System.Windows.Forms.TextBox();
             this.chkSerialPorts = new System.Windows.Forms.CheckBox();
+            this.chkRedirectAudioCapture = new System.Windows.Forms.CheckBox();
             this.label10 = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
@@ -141,6 +142,16 @@
             this.chkSerialPorts.Text = "Seria&l ports";
             this.chkSerialPorts.UseVisualStyleBackColor = true;
             // 
+            // chkRedirectAudioCapture
+            // 
+            this.chkRedirectAudioCapture.AutoSize = true;
+            this.chkRedirectAudioCapture.Location = new System.Drawing.Point(121, 143);
+            this.chkRedirectAudioCapture.Name = "chkRedirectAudioCapture";
+            this.chkRedirectAudioCapture.Size = new System.Drawing.Size(138, 17);
+            this.chkRedirectAudioCapture.TabIndex = 6;
+            this.chkRedirectAudioCapture.Text = "Redirect &microphone";
+            this.chkRedirectAudioCapture.UseVisualStyleBackColor = true;
+            // 
             // label10
             // 
             this.label10.AutoSize = true;
@@ -164,6 +175,7 @@
             this.Controls.Add(this.chkPrinters);
             this.Controls.Add(this.txtDesktopShare);
             this.Controls.Add(this.chkSerialPorts);
+            this.Controls.Add(this.chkRedirectAudioCapture);
             this.Controls.Add(this.label10);
             
             this.Name = "RdpLocalResourcesUserControl";
@@ -184,6 +196,7 @@
         private System.Windows.Forms.CheckBox chkPrinters;
         private System.Windows.Forms.TextBox txtDesktopShare;
         private System.Windows.Forms.CheckBox chkSerialPorts;
+        private System.Windows.Forms.CheckBox chkRedirectAudioCapture;
         private System.Windows.Forms.Label label10;
     }
 }

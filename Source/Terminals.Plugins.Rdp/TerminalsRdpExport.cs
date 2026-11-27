@@ -65,6 +65,8 @@ namespace Terminals.Integration.Export
                 w.WriteElementString("redirectClipboard", favorite.RedirectClipboard.ToString());
             if (favorite.RedirectDevices)
                 w.WriteElementString("redirectDevices", favorite.RedirectDevices.ToString());
+            if (favorite.RedirectAudioCapture)
+                w.WriteElementString("redirectAudioCapture", favorite.RedirectAudioCapture.ToString());
             if (!String.IsNullOrEmpty(favorite.DesktopShare))
                 w.WriteElementString("desktopShare", favorite.DesktopShare);
         }

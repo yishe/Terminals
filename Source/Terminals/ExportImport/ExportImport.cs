@@ -118,6 +118,7 @@ namespace Terminals.ExportImport
             w.WriteElementString("redirectSmartCards", favorite.RedirectSmartCards.ToString());
             w.WriteElementString("redirectClipboard", favorite.RedirectClipboard.ToString());
             w.WriteElementString("redirectDevices", favorite.RedirectDevices.ToString());
+            w.WriteElementString("redirectAudioCapture", favorite.RedirectAudioCapture.ToString());
 
             w.WriteElementString("sounds", favorite.Sounds.ToString());
             w.WriteElementString("serverName", favorite.ServerName);
@@ -397,6 +398,9 @@ namespace Terminals.ExportImport
                             break;
                         case "redirectDevices":
                             favorite.RedirectDevices = ReadBool(reader.ReadString());
+                            break;
+                        case "redirectAudioCapture":
+                            favorite.RedirectAudioCapture = ReadBool(reader.ReadString());
                             break;
                         case "sounds":
                             favorite.Sounds = ReadRemoteSounds(reader.ReadString());
